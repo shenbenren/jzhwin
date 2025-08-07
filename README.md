@@ -7,12 +7,12 @@
 
 <h1 align="center">👨‍💻 基本信息</h1>
 
-**计算机科学与技术专业大三在读学生**
+**计算机科学与技术专业**
 </br>
-**专注于Java为主的后端开发,热爱钻研新技术**
+**专注于PHP为主的后端开发,热爱钻研新技术**
 
-[![CSDN博客](https://img.shields.io/badge/CSDN博客-2302_79380280-red?style=flat-square)](https://blog.csdn.net/2302_79380280)
-[![Email](https://img.shields.io/badge/Email-3323223659@qq.com-blue?style=flat-square&logo=email)](https://mail.qq.com/)
+[![CSDN博客](https://img.shields.io/badge/CSDN博客-2302_79380280-red?style=flat-square)](https://blog.csdn.net/jzhwin)
+[![Email](https://img.shields.io/badge/Email-2051898188@qq.com-blue?style=flat-square&logo=email)](https://mail.qq.com/)
 </div>
 <!-- 工具与语言组合展示区 -->
 <div align="center">
@@ -22,7 +22,7 @@
     <div>
       <p align="center">
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=idea,pycharm,vscode,mysql,mongodb,redis,elasticsearch,rabbitmq,kafka,git,linux,docker,jenkins,postman" />
+          <img src="https://skillicons.dev/icons?i=phpstorm,pycharm,vscode,mysql,mongodb,redis,elasticsearch,rabbitmq,kafka,git,linux,docker,jenkins,postman" />
         </a>
       </p>
     </div>
@@ -35,13 +35,13 @@
     <div>
       <p align="center">
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=java,py,js,ts,html,css,spring,vue" />
+          <img src="https://skillicons.dev/icons?i=php,java,py,js,ts,html,css,spring,vue" />
         </a>
       </p>
     </div>
 </div>
 <!-- 核心项目展示 -->
-<h1 align="center">🌟 代表性项目</h1>
+<!-- <h1 align="center">🌟 代表性项目</h1>
 <p align="center">
   <a href="https://github.com/3323223659?tab=repositories">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=3323223659&repo=WeChat-backEnd&theme=default&show_owner=true" />
@@ -49,7 +49,7 @@
   <a href="https://github.com/3323223659?tab=repositories">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=3323223659&repo=YClub&theme=default&show_owner=true" />
   </a>
-</p>
+</p> -->
 
 <h1 align="center">📊 语言使用分布</h1>
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=3323223659&layout=compact&hide_border=true&langs_count=8&theme=default" alt="语言统计" />
